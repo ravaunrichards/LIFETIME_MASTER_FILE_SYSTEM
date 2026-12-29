@@ -1,0 +1,7 @@
+HOW TO USE THIS TEMPLATE
+
+1. Copy the entire template folder. Do not rename or edit the original template.
+2. Rename the copy with a clear project/business/release name.
+3. Add a date only when it helps identify the item, using YYYY-MM-DD.
+4. Put final approved files in the final/deliverables folder.
+5. Move the completed copy to the relevant completed or archive folder when closed.
