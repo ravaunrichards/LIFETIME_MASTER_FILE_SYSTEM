@@ -1,0 +1,18 @@
+BACKUP AND RECOVERY POLICY
+==========================
+A folder structure is not a backup. Keep copies in separate places.
+
+Recommended approach:
+- Working copy: your main computer or primary storage.
+- Local backup: an external drive disconnected when not backing up.
+- Offsite/cloud backup: a separate trusted location with strong account security.
+
+For important records, use encryption and multi-factor authentication. Avoid carrying a single external drive as the only copy.
+
+At least once every few months:
+1. Check that backups completed.
+2. Open a few backed-up files.
+3. Restore a test file to a temporary folder.
+4. Record the date and result in BACKUP_RESTORE_LOG.csv.
+
+Never store encryption keys and passwords in the same unprotected folder as the backups they unlock.

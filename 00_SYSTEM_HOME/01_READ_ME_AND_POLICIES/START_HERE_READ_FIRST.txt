@@ -1,0 +1,47 @@
+LIFETIME MASTER FILE SYSTEM — START HERE
+========================================
+
+PURPOSE
+This is a long-term filing system for personal life, family records, education, employment, business, creative work, technology, money, household records, media, projects, and archives. The numbered top-level categories are designed to remain stable for years.
+
+IMPORTANT: This ZIP contains an empty folder structure and starter guides. It does NOT contain or automatically sort your existing private files. You must copy your old folders into 90_OLD_FOLDERS_AND_MIGRATION first, then migrate copies into their permanent destinations.
+
+THE FOUR RULES
+1. INBOX: New unsorted files go into 01_INBOX_AND_TO_SORT.
+2. FILE: Move each reviewed file into the single best permanent category.
+3. PRESERVE: Copy old folders before sorting. Never delete the only original during migration.
+4. BACK UP: Keep at least one separate backup copy on another device or secure cloud location. Test restoring a file.
+
+HOW TO USE IT
+- Extract this ZIP into your main Documents folder or a dedicated external drive.
+- Keep the main folder name stable: LIFETIME_MASTER_FILE_SYSTEM.
+- Use each numbered top-level folder as the permanent home for a subject.
+- Use the README.txt in each folder to understand its purpose.
+- For recurring records, use year folders such as 2026, then month folders such as 2026-11 where useful.
+- Use the supplied business, project, and music release templates by copying them for each new item.
+- Keep one authoritative copy of a file. Use shortcuts or links instead of making many conflicting copies.
+
+MIGRATING EXISTING FOLDERS
+1. Make a backup of the current files first.
+2. Copy each old folder into 90_OLD_FOLDERS_AND_MIGRATION/01_UNTOUCHED_SOURCE_COPIES.
+3. Add a row to OLD_FOLDER_MIGRATION_REGISTER.csv with its source, date, and status.
+4. Work from a copy in 02_MIGRATION_WORKING_COPIES.
+5. Move or copy files into their matching permanent categories; preserve original filenames where useful.
+6. Open important files after copying and compare file counts or sizes where practical.
+7. Mark the source as verified only after checking the destination.
+8. Keep the original source until you have a verified backup and are certain nothing is missing.
+
+PRIVACY AND SECURITY
+- Do not store passwords, bank PINs, payment card security codes, private keys, or account recovery codes in this folder system.
+- Use a reputable password manager for credentials.
+- Encrypt folders/devices that contain IDs, health information, financial records, legal files, or children's records.
+- Share only the minimum files needed and remove access when no longer required.
+- Follow applicable legal retention requirements; do not delete records just because a folder is old.
+
+LONG-TERM MAINTENANCE
+- Weekly: clear the inbox.
+- Monthly: check active projects, bills, and backup logs.
+- Yearly: create the new year folder where needed, review old records, and test a backup restore.
+- Archive inactive material into 99_ARCHIVE_CLOSED_AND_INACTIVE; do not mix it into active folders.
+
+This structure is intentionally broad. You do not need to use every category. Keep unused folders for later or remove empty optional subfolders only if you are certain you will not need them.

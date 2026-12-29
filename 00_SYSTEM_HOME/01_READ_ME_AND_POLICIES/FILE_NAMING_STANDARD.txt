@@ -1,0 +1,17 @@
+FILE NAMING STANDARD
+====================
+Use: YYYY-MM-DD_Subject_DocumentType_Status_v01.ext
+Examples:
+2026-11-17_Budget_November_DRAFT_v01.xlsx
+2026-11-17_Employment_Contract_SIGNED.pdf
+2026-11-17_ProjectBrief_FINAL_v02.docx
+2026-11-17_ArtistName_SongTitle_CoverArt_FINAL.png
+
+Rules:
+- Prefer dates in YYYY-MM-DD format so files sort correctly.
+- Use short descriptive names; avoid names like final-final-new2.
+- Use DRAFT, REVIEW, APPROVED, SIGNED, or FINAL only when it accurately describes the status.
+- Increase version numbers for meaningful revisions: v01, v02, v03.
+- Keep original filenames when they contain official reference numbers or are needed for traceability.
+- Avoid characters that cause problems across Windows, Android, macOS, and cloud storage: \ / : * ? " < > |.
+- Do not put passwords, full payment card numbers, or highly sensitive personal data in filenames.

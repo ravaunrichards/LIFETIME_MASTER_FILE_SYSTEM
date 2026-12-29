@@ -1,0 +1,16 @@
+YEAR AND PROJECT FOLDER GUIDE
+=============================
+For recurring records, use a year folder only when it improves retrieval:
+  Category / 2026 / 2026-11 / document.pdf
+
+For a single one-off item, do not create unnecessary layers. Keep folder depth practical (usually no more than 4–5 levels).
+
+For major work, copy one of the included templates:
+- Business: 10_BUSINESS_AND_SELF_EMPLOYMENT/.../00_COPY_THIS_BUSINESS_TEMPLATE
+- Personal project: 19_LIFE_GOALS_AND_PERSONAL_PROJECTS/00_COPY_THIS_PROJECT_TEMPLATE
+- Music release: 14_MUSIC_ARTIST_AND_LABEL/.../00_COPY_THIS_RELEASE_TEMPLATE
+
+Use descriptive instance names, e.g.:
+  2026_New_Business_Name
+  2026-11_Home_Repair_Project
+  2027-03_Song_Title_Single
