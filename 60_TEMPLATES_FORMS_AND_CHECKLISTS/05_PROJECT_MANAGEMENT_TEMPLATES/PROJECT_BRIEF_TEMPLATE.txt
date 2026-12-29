@@ -1,0 +1,16 @@
+PROJECT BRIEF
+
+Project name:
+Purpose / problem to solve:
+Desired outcome:
+Scope included:
+Scope excluded:
+Owner / participants:
+Start date:
+Target date:
+Budget / resources:
+Risks / dependencies:
+Milestones:
+Acceptance criteria:
+Current status:
+Next action:
